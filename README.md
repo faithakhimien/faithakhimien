@@ -13,24 +13,26 @@
 </p>
 
 ## 🚀 About Me 
-I'm a data analyst passionate about helping businesses make sense of their data. I enjoy transforming complex, messy datasets into clear stories and actionable insights.
+I'm a data analyst with a background in Biochemistry, passionate about transforming complex, messy datasets into meaningful insights that support better decision-making.
 
-My focus is on building dashboards that get used, automating repetitive tasks to free up teams for more interesting problems, and creating models that help businesses plan for the future.
+I enjoy working with data to uncover trends, answer questions, and present findings in a clear and simple way. I'm currently building hands-on projects to strengthen my skills in data cleaning, analysis, and visualization.
 
-When I'm not working with data, I enjoy reading, singing, and watching movies. I love the "aha!" moment when data reveals something new and useful.
+I'm particularly interested in solving real-world problems using data and continuously improving my analytical thinking.
+
+When I'm not working with data, I enjoy reading, singing, and watching movies.
 
 <!-- 🌐 Replace "your-username" with your actual GitHub username -->
 ### [🏆 Check Out My Full Portfolio Website](https://faithakhimien.github.io/)
       
 ## 🔭 What I'm Currently Working On 
 
-- **Project A:** [Brief, one-line description of a project, e.g., Building a sales forecasting model in Python.]  
-- **Project B:** [Brief, one-line description of another project, e.g., Creating an interactive marketing dashboard in Power BI.]
+- **Project A:** Customer Churn Analysis: Exploring customer behaviour and identifying factors influencing churn using PostgreSQL.  
+- **Project B:** Data Visualization Project: Building interactive dashboards in Power BI.
 
 ## 🌱 Currently Learning 
 
-- [A new skill or technology you're exploring, e.g., Advanced machine learning techniques in Scikit-learn.]
-- [Another skill, e.g., Cloud data warehousing with Google BigQuery.]
+- Advanced SQL for data analysis
+- Data visualization best practices in Power BI
 
 ## 🛠️ Technical Skillset
 
