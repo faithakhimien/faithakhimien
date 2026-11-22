@@ -25,9 +25,8 @@ When I'm not working with data, I enjoy reading, singing, and watching movies.
 ### [🏆 Check Out My Full Portfolio Website](https://faithakhimien.github.io/)
       
 ## 🔭 What I'm Currently Working On 
-
-- **Project A:** Customer Churn Analysis: Exploring customer behaviour and identifying factors influencing churn using PostgreSQL.  
-- **Project B:** Data Visualization Project: Building interactive dashboards in Power BI.
+  
+  Data Visualization Project: Building interactive dashboards in Power BI.
 
 ## 🌱 Currently Learning 
 
